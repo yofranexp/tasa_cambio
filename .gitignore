@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Entorno y archivos comprimidos
+.env
+*.zip
+*.rar
+
+# Registro personal de operaciones (protegido en repo público)
+data/divisas.csv

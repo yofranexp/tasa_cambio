@@ -1,0 +1,337 @@
+{
+  "snapshots_total": 66697,
+  "snapshots_descartados_outlier": 11,
+  "periodo": "2026-01-17 a 2026-08-20",
+  "dias_totales": 216,
+  "dias_con_>=20h": 215,
+  "spread_mediana_pct": 0.029,
+  "precio_inicio": 451.92,
+  "precio_fin": 912.47,
+  "subida_total_pct": 101.9,
+  "deriva_diaria_media_pct": 0.327,
+  "deriva_diaria_mediana_pct": 0.084,
+  "prob_dia_sube": 55.8,
+  "vol_diaria_pct": 1.472,
+  "perfil_intradia_detrend_media_pct": {
+    "0": -0.032,
+    "1": -0.046,
+    "2": -0.077,
+    "3": -0.098,
+    "4": -0.115,
+    "5": -0.121,
+    "6": -0.116,
+    "7": -0.126,
+    "8": -0.13,
+    "9": -0.127,
+    "10": -0.037,
+    "11": -0.043,
+    "12": -0.005,
+    "13": 0.019,
+    "14": 0.091,
+    "15": 0.13,
+    "16": 0.174,
+    "17": 0.172,
+    "18": 0.167,
+    "19": 0.101,
+    "20": 0.065,
+    "21": 0.064,
+    "22": 0.073,
+    "23": 0.054
+  },
+  "amplitud_perfil_pct": 0.304,
+  "hora_max_mas_probable_crudo": {
+    "hora": 23,
+    "prob_%": 11.6
+  },
+  "hora_min_mas_probable_crudo": {
+    "hora": 8,
+    "prob_%": 13.5
+  },
+  "hora_max_mas_probable_sin_tend": {
+    "hora": 18,
+    "prob_%": 9.3
+  },
+  "hora_min_mas_probable_sin_tend": {
+    "hora": 8,
+    "prob_%": 14.9
+  },
+  "prob_max_entre_22_y_03_crudo_%": 32.1,
+  "noches_evaluadas": 214,
+  "mejor_par_sin_costos": {
+    "vender_hora": 20,
+    "comprar_hora": 8,
+    "n": 214.0,
+    "prob_ganar_%": 64.019,
+    "ic95_lo_%": 57.393,
+    "ic95_hi_%": 70.15,
+    "ret_medio_%": 0.304,
+    "ret_mediano_%": 0.211,
+    "peor_%": -3.98,
+    "mejor_%": 7.044
+  },
+  "caso_1am_8am_sin_costos": {
+    "n": 214.0,
+    "prob_ganar_%": 37.85,
+    "ic95_lo_%": 31.62,
+    "ic95_hi_%": 44.509,
+    "ret_medio_%": -0.08,
+    "ret_mediano_%": -0.154,
+    "peor_%": -3.217,
+    "mejor_%": 6.807
+  },
+  "caso_10pm_8am_sin_costos": {
+    "n": 214.0,
+    "prob_ganar_%": 62.15,
+    "ic95_lo_%": 55.491,
+    "ic95_hi_%": 68.38,
+    "ret_medio_%": 0.207,
+    "ret_mediano_%": 0.138,
+    "peor_%": -3.245,
+    "mejor_%": 6.771
+  },
+  "mejor_par_pago_movil_0.3": {
+    "vender_hora": 20,
+    "comprar_hora": 8,
+    "n": 214.0,
+    "prob_ganar_%": 42.523,
+    "ic95_lo_%": 36.089,
+    "ic95_hi_%": 49.222,
+    "ret_medio_%": 0.004,
+    "ret_mediano_%": -0.089,
+    "peor_%": -4.267,
+    "mejor_%": 6.724
+  },
+  "caso_1am_8am_pago_movil_0.3": {
+    "n": 214.0,
+    "prob_ganar_%": 21.495,
+    "ic95_lo_%": 16.52,
+    "ic95_hi_%": 27.476,
+    "ret_medio_%": -0.379,
+    "ret_mediano_%": -0.453,
+    "peor_%": -3.507,
+    "mejor_%": 6.488
+  },
+  "caso_10pm_8am_pago_movil_0.3": {
+    "n": 214.0,
+    "prob_ganar_%": 37.383,
+    "ic95_lo_%": 31.177,
+    "ic95_hi_%": 44.034,
+    "ret_medio_%": -0.093,
+    "ret_mediano_%": -0.162,
+    "peor_%": -3.534,
+    "mejor_%": 6.452
+  },
+  "mejor_par_realista_0.3+spread_0.5": {
+    "vender_hora": 20,
+    "comprar_hora": 8,
+    "n": 214.0,
+    "prob_ganar_%": 21.963,
+    "ic95_lo_%": 16.937,
+    "ic95_hi_%": 27.977,
+    "ret_medio_%": -0.492,
+    "ret_mediano_%": -0.584,
+    "peor_%": -4.742,
+    "mejor_%": 6.195
+  },
+  "caso_1am_8am_realista_0.3+spread_0.5": {
+    "n": 214.0,
+    "prob_ganar_%": 5.607,
+    "ic95_lo_%": 3.236,
+    "ic95_hi_%": 9.544,
+    "ret_medio_%": -0.873,
+    "ret_mediano_%": -0.947,
+    "peor_%": -3.985,
+    "mejor_%": 5.96
+  },
+  "caso_10pm_8am_realista_0.3+spread_0.5": {
+    "n": 214.0,
+    "prob_ganar_%": 15.421,
+    "ic95_lo_%": 11.196,
+    "ic95_hi_%": 20.865,
+    "ret_medio_%": -0.588,
+    "ret_mediano_%": -0.657,
+    "peor_%": -4.013,
+    "mejor_%": 5.924
+  },
+  "fuera_de_muestra": {
+    "par_elegido_1a_mitad": "20:00 -> 09:00",
+    "ret_medio_1a_mitad_%": 0.327,
+    "prob_ganar_1a_mitad_%": 72.9,
+    "ret_medio_2a_mitad_%": -0.324,
+    "prob_ganar_2a_mitad_%": 21.5
+  },
+  "adivino_perfecto": {
+    "ret_medio_%": 0.601,
+    "prob_ganar_%": 72.9
+  },
+  "capital_vs_meta_mejor_par": {
+    "300": {
+      "ganancia_media_usd": 0.01,
+      "P(>=5usd)_%": 3.7,
+      "P(>=10usd)_%": 0.9,
+      "P(perder)_%": 57.5,
+      "peor_noche_usd": -12.8,
+      "suma_periodo_usd": 2.82
+    },
+    "500": {
+      "ganancia_media_usd": 0.02,
+      "P(>=5usd)_%": 7.0,
+      "P(>=10usd)_%": 1.9,
+      "P(perder)_%": 57.5,
+      "peor_noche_usd": -21.33,
+      "suma_periodo_usd": 4.7
+    },
+    "800": {
+      "ganancia_media_usd": 0.04,
+      "P(>=5usd)_%": 16.8,
+      "P(>=10usd)_%": 5.6,
+      "P(perder)_%": 57.5,
+      "peor_noche_usd": -34.14,
+      "suma_periodo_usd": 7.53
+    },
+    "1000": {
+      "ganancia_media_usd": 0.04,
+      "P(>=5usd)_%": 22.0,
+      "P(>=10usd)_%": 7.0,
+      "P(perder)_%": 57.5,
+      "peor_noche_usd": -42.67,
+      "suma_periodo_usd": 9.41
+    },
+    "2000": {
+      "ganancia_media_usd": 0.09,
+      "P(>=5usd)_%": 29.9,
+      "P(>=10usd)_%": 22.0,
+      "P(perder)_%": 57.5,
+      "peor_noche_usd": -85.34,
+      "suma_periodo_usd": 18.82
+    },
+    "5000": {
+      "ganancia_media_usd": 0.22,
+      "P(>=5usd)_%": 34.1,
+      "P(>=10usd)_%": 30.8,
+      "P(perder)_%": 57.5,
+      "peor_noche_usd": -213.34,
+      "suma_periodo_usd": 47.04
+    }
+  },
+  "subida_por_dia_semana": {
+    "Lun": {
+      "sube_media_%": 0.38,
+      "n": 31,
+      "prob_sube": 67.742
+    },
+    "Mar": {
+      "sube_media_%": 1.009,
+      "n": 31,
+      "prob_sube": 74.194
+    },
+    "Mie": {
+      "sube_media_%": 0.809,
+      "n": 31,
+      "prob_sube": 70.968
+    },
+    "Jue": {
+      "sube_media_%": 0.325,
+      "n": 31,
+      "prob_sube": 54.839
+    },
+    "Vie": {
+      "sube_media_%": -0.172,
+      "n": 30,
+      "prob_sube": 46.667
+    },
+    "Sab": {
+      "sube_media_%": 0.095,
+      "n": 30,
+      "prob_sube": 40.0
+    },
+    "Dom": {
+      "sube_media_%": -0.181,
+      "n": 31,
+      "prob_sube": 35.484
+    }
+  },
+  "estrategia_1am_8am_por_noche": {
+    "Lun noche": {
+      "n": 31.0,
+      "prob_ganar_%": 25.81,
+      "ret_medio_%": -0.25
+    },
+    "Mar noche": {
+      "n": 31.0,
+      "prob_ganar_%": 25.81,
+      "ret_medio_%": -0.36
+    },
+    "Mie noche": {
+      "n": 31.0,
+      "prob_ganar_%": 12.9,
+      "ret_medio_%": -0.4
+    },
+    "Jue noche": {
+      "n": 30.0,
+      "prob_ganar_%": 33.33,
+      "ret_medio_%": -0.3
+    },
+    "Vie noche": {
+      "n": 30.0,
+      "prob_ganar_%": 10.0,
+      "ret_medio_%": -0.48
+    },
+    "Sab noche": {
+      "n": 30.0,
+      "prob_ganar_%": 10.0,
+      "ret_medio_%": -0.55
+    },
+    "Dom noche": {
+      "n": 31.0,
+      "prob_ganar_%": 32.26,
+      "ret_medio_%": -0.31
+    }
+  },
+  "rango_intradia_medio_%_por_dia": {
+    "Lun": 3.19,
+    "Mar": 2.61,
+    "Mie": 2.407,
+    "Jue": 1.743,
+    "Vie": 1.799,
+    "Sab": 1.004,
+    "Dom": 1.062
+  },
+  "subida_por_tramo_mes": {
+    "1-5": {
+      "sube_media_%": 0.314,
+      "n": 35,
+      "prob_sube": 54.286
+    },
+    "6-13": {
+      "sube_media_%": 0.394,
+      "n": 56,
+      "prob_sube": 62.5
+    },
+    "14-16 (quincena)": {
+      "sube_media_%": 0.206,
+      "n": 21,
+      "prob_sube": 52.381
+    },
+    "17-27": {
+      "sube_media_%": 0.583,
+      "n": 80,
+      "prob_sube": 61.25
+    },
+    "28-31 (fin mes)": {
+      "sube_media_%": -0.6,
+      "n": 23,
+      "prob_sube": 26.087
+    }
+  },
+  "subida_por_mes_%": {
+    "2026-01": 13.46,
+    "2026-02": 18.61,
+    "2026-03": 8.6,
+    "2026-04": -3.58,
+    "2026-05": 16.35,
+    "2026-06": 0.31,
+    "2026-07": 15.46,
+    "2026-08": 7.7
+  }
+}
